@@ -1,25 +1,25 @@
 class Pepe < Formula
   desc "HTTP load generator and performance testing tool"
   homepage "https://github.com/omarmhaimdat/pepe"
-  version "0.57.0"
+  version "0.58.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/omarmhaimdat/pepe/releases/download/v0.57.0/pepe-aarch64-apple-darwin.tar.xz"
-      sha256 "92c5e0d1bcc4cfb635abaf635f24f4b25b177961d15448b14c5cb4325994c22d"
+      url "https://github.com/omarmhaimdat/pepe/releases/download/v0.58.1/pepe-aarch64-apple-darwin.tar.xz"
+      sha256 "0546093c71767a02b14e01feab47e421db39c45b41923bf44ebb2d430ae77851"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/omarmhaimdat/pepe/releases/download/v0.57.0/pepe-x86_64-apple-darwin.tar.xz"
-      sha256 "b2975dc4342f214792aceb45627a4cd4300706a42110de6abcae615a4f9221e0"
+      url "https://github.com/omarmhaimdat/pepe/releases/download/v0.58.1/pepe-x86_64-apple-darwin.tar.xz"
+      sha256 "d6ac14370e784eaaded397e596e4f7630e2e07a81cca64306744175160fdc12a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/omarmhaimdat/pepe/releases/download/v0.57.0/pepe-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "ddae8e3c7e47c047892610cedb6e5d7c74a8f5183d5b9d50f2021d7e66761c69"
+      url "https://github.com/omarmhaimdat/pepe/releases/download/v0.58.1/pepe-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "660fd583b90126f8a38bd5f9fb6986a5f19c3ad9e4f4d40a60b822071f102d19"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/omarmhaimdat/pepe/releases/download/v0.57.0/pepe-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "fb5d913de0995407d54dccc6fded6449b095d6f5a7273b169404ea4a93c4a92b"
+      url "https://github.com/omarmhaimdat/pepe/releases/download/v0.58.1/pepe-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "f26202233d234fd4d9699817ff5868c930b0a7756397f4bea310851bc784db1d"
     end
   end
   license "MIT"
